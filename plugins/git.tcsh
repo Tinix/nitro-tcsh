@@ -1,0 +1,15 @@
+# nitro-tcsh plugin: git
+alias gst 'git status'
+alias ga 'git add'
+alias gaa 'git add -A'
+alias gc 'git commit -m'
+alias gca 'git commit -am'
+alias gp 'git push'
+alias gl 'git pull'
+alias gd 'git diff'
+alias gb 'git branch'
+alias gsw 'git switch'
+alias glog 'git log --oneline --graph --decorate'
+
+alias ll='ls -lh'
+alias la='ls -la'

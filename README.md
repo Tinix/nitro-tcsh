@@ -24,6 +24,22 @@ git clone https://github.com/Tinix/nitro-tcsh.git ~/.nitro
 ~/.nitro/install.sh
 ~~~
 
+## Configuration
+
+Add these lines to your `~/.tcshrc`. Set the theme and the plugins **before** the `source` line, because Nitro loads them when it starts:
+
+    setenv NITRO_HOME ~/.nitro
+    set NITRO_THEME = bat-dark
+    set NITRO_PLUGINS = (git z)
+    source $NITRO_HOME/nitro.tcsh
+
+After a change, reload it with `source ~/.tcshrc`.
+
+## Plugins
+
+- **git:** short aliases such as `gst`, `gaa`, `gc`, `gp` and `glog`.
+- **z:** jump to a directory by name. `z nitro` goes to the closest folder whose name starts with `nitro`.
+
 Then open a new terminal, or run:
 
 ~~~

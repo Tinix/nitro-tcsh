@@ -1,5 +1,4 @@
 # nitro-tcsh theme: nitro
-# Fox-style two-line prompt with the intheloop arrow and Nerd Font icons.
 
 set _e = "`printf '\033'`"
 set _cyan    = "%{${_e}[36m%}"
